@@ -67,14 +67,16 @@ header h1 {
 .shop-link {
     background-color: #C46B45;
     display: block;
-    width: 123px;
-    border-radius: 8%;
+    width: 120px;
+    border-radius: 8px;
     color: #F9F8F4;
     font-weight: bold;
     font-size: 13px;
-    height: 39px;
     text-align: center;
-    padding: 13px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
 }
 
 .copy {
